@@ -4,13 +4,13 @@
 
 # NuxtPro:开源的Nuxt SaaS一站式出海模板 | 多语言、支付和友好SEO（Nuxt3）
 
- NuxtPro是一款基于Nuxt3的开源企业级SaaS模板，预集成全球支付网关（Stripe/Cream）、谷歌OAuth、多语言路由和SEO优化工具。为开发人员提供SSR/SSG支持，开箱即用。
+ NuxtPro是一款基于Nuxt3的开源企业级SaaS模板，预集成全球支付网关（Stripe/Waffo Pancake/Paypal/Bagel Pay/Cream）、谷歌OAuth、多语言路由和SEO优化工具。为开发人员提供SSR/SSG支持，开箱即用。
 
 - [👉 源码地址](https://github.com/PennyJoly/NuxtPro)
 
 🚀 如果你在寻找基于Nuxt框架，且自带后台管理系统，前后端兼容友好的一站式出海Saas模板，不妨看看NuxtPro的商业版?(https://nuxtpro.com). NuxtPro商业版让您1小时快速上线MVP，验证需求，节省大量研发时间。NuxtPro专注于小而美的产品，让您有更多时间花在推广和运营上，搭配上主流的AI产品，一人公司即可高效地创收。
 
-👉 NuxtPro 商业版 $40 刀 限时早鸟折扣券 -> https://x.com/PennyJoly
+👉 NuxtPro 商业版 了解更多详情 -> https://x.com/PennyJoly
 
 
 
@@ -26,6 +26,7 @@
 - 💰 Stripe -> 最好、最安全的在线支付服务.
 - 💳 BagelPay -> 为 SaaS 和独立开发者提供稳定简单配置的的在线收款服务.
 - 💳 Creem -> 为 SaaS 和独立开发者提供稳定的的在线支付服务.
+- 💳 Waffo Pancake -> 为 SaaS 和独立开发者提供稳定简单配置的的在线收款服务.
 - ✉️ Resend -> 为开发者们打造的现代邮件API服务.
 - 👄 i18n -> 开源且轻松地为Nuxt项目添加国际化支持,再小的语种都不怕.
 - 💨 plausible -> 开源且隐私友好的Google Analytics 替代品.
@@ -220,10 +221,8 @@ Hey，这里是Kevin，一个别具一格的ENTJ-H型独立开发者，不受约
 
 ## kevin的其余产品
 
-- [Remover.plus - 免费sora2视频去水印](https://remover.plus)
+- [CodeProxy - Codex 高额度订阅与 API 网关，1元人民币=1美刀额度](https://codeproxy.dev)
 - [FreeTempMail - 开源免费临时邮箱](https://mail.aitre.cc)
-- [NuxtDir - 发现全球热门ai工具导航站](https://nuxtdir.com)
-- [CheapGpt - 企业级AI大模型中转，1元人民币=1美刀额度](https://ai.linktre.cc)
 - [linktre-tools - 独立开发出海工具大全](https://github.com/PennyJoly/linktre-tools)
 
 

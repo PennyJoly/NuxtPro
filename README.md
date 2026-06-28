@@ -4,7 +4,7 @@
 
 # NuxtPro: Open Source Nuxt SaaS All-in-One Template for Global Expansion | Multilingual, Payment, and SEO Friendly (Nuxt3)
 
-NuxtPro is an open-source enterprise-level SaaS template based on Nuxt3, pre-integrated with global payment gateways (Stripe/Cream), Google OAuth, multilingual routing, and SEO optimization tools. It provides developers with SSR/SSG support, ready to use out of the box.
+NuxtPro is an open-source enterprise-level SaaS template based on Nuxt3, pre-integrated with global payment gateways (Stripe/Waffo Pancake/Paypal/Bagel Pay/Cream), Google OAuth, multilingual routing, and SEO optimization tools. It provides developers with SSR/SSG support, ready to use out of the box.
 
 - [👉 Source Code](https://github.com/PennyJoly/NuxtPro)
 
@@ -22,6 +22,7 @@ Highly integrated with the most popular open-source technology stack solutions, 
 - 🎨 Tailwindcss -> An open-source CSS framework for rapid UI development.
 - 🔍 DrizzleOrm -> An open-source next-generation database toolkit for Node.js and TypeScript.
 - 💰 Stripe -> The best and most secure online payment service.
+- 💳 Waffo Pancake -> A stable online payment service for SaaS and independent developers.
 - 💳 BagelPay -> A stable online payment service for SaaS and independent developers.
 - 💳 Creem -> A stable online payment service for SaaS and independent developers.
 - ✉️ Resend -> A modern email API service built for developers.
@@ -207,10 +208,8 @@ For consulting and learning more about globalization, please contact c2500338766
 
 ## kevin‘s other product
 
-- [Remover.plus - Free sora2 watermark remover](https://remover.plus)
+- [CodeProxy - High-Quota Codex Subscription & API Gateway ,¥1 = $1](https://codeproxy.dev)
 - [FreeTempMail - opensource free temp mail](https://mail.aitre.cc)
-- [NuxtDir - discover powerful ai website worldwide](https://nuxtdir.com)
-- [CheapGpt - ai llm gateway,¥1 = $1](https://ai.linktre.cc)
 - [linktre-tools - indie maker tools](https://github.com/PennyJoly/linktre-tools)
 
 <a href="https://buymeacoffee.com/c2500338765" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 60px !important;width: 217px !important;" ></a>

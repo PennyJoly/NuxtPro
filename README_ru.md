@@ -2,7 +2,7 @@
 
 # NuxtPro: Открытый шаблон SaaS на базе Nuxt для выхода на зарубежные рынки | Мультиязычность, платежи и SEO (Nuxt3)
 
-NuxtPro — это открытый корпоративный шаблон SaaS на базе Nuxt3, с предустановленными глобальными платежными шлюзами (Stripe/Cream), Google OAuth, мультиязычной маршрутизацией и инструментами SEO-оптимизации. Предоставляет поддержку SSR/SSG, готов к использованию «из коробки».
+NuxtPro — это открытый корпоративный шаблон SaaS на базе Nuxt3, с предустановленными глобальными платежными шлюзами (Stripe/Waffo Pancake/Paypal/Bagel Pay/Cream), Google OAuth, мультиязычной маршрутизацией и инструментами SEO-оптимизации. Предоставляет поддержку SSR/SSG, готов к использованию «из коробки».
 
 - [👉 Исходный код](https://github.com/PennyJoly/NuxtPro)
 
@@ -21,6 +21,7 @@ NuxtPro — это открытый корпоративный шаблон SaaS
 - 🎨 Tailwindcss -> Открытый CSS-фреймворк для быстрой разработки UI.
 - 🔍 DrizzleOrm -> Open-source ORM нового поколения для Node.js и TypeScript.
 - 💰 Stripe -> Лучший и самый безопасный онлайн-платежный сервис.
+- 💳 Waffo Pancake -> Стабильные онлайн-платежи для SaaS и инди-разработчиков.
 - 💳 BagelPay -> Стабильные онлайн-платежи для SaaS и инди-разработчиков.
 - 💳 Creem -> Стабильные онлайн-платежи для SaaS и инди-разработчиков.
 - ✉️ Resend -> Современный email API для разработчиков.
@@ -209,10 +210,8 @@ Apache 2.0 License
 
 ## kevin‘s other product
 
-- [Remover.plus - Free sora2 watermark remover](https://remover.plus)
+- [CodeProxy - High-Quota Codex Subscription & API Gateway ,¥1 = $1](https://codeproxy.dev)
 - [FreeTempMail - opensource free temp mail](https://mail.aitre.cc)
-- [NuxtDir - discover powerful ai website worldwide](https://nuxtdir.com)
-- [CheapGpt - ai llm gateway,¥1 = $1](https://ai.linktre.cc)
 - [linktre-tools - indie maker tools](https://github.com/PennyJoly/linktre-tools)
 
 <a href="https://buymeacoffee.com/c2500338765" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 60px !important;width: 217px !important;" ></a>

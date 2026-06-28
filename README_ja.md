@@ -4,7 +4,7 @@
 
 # NuxtPro: オープンソースのNuxt SaaSワンストップ海外展開テンプレート | 多言語、決済、SEOフレンドリー（Nuxt3）
 
- NuxtProは、Nuxt3をベースにしたオープンソースのエンタープライズ級SaaSテンプレートで、グローバル決済ゲートウェイ（Stripe/Cream）、Google OAuth、多言語ルーティング、SEO最適化ツールがプリインストールされています。開発者向けにSSR/SSGサポートを提供し、すぐに利用可能です。
+ NuxtProは、Nuxt3をベースにしたオープンソースのエンタープライズ級SaaSテンプレートで、グローバル決済ゲートウェイ（Stripe/Waffo Pancake/Paypal/Bagel Pay/Cream）、Google OAuth、多言語ルーティング、SEO最適化ツールがプリインストールされています。開発者向けにSSR/SSGサポートを提供し、すぐに利用可能です。
 
 - [👉 ソースコード](https://github.com/PennyJoly/NuxtPro)
 
@@ -22,6 +22,7 @@
 - 🎨 Tailwindcss -> 迅速なUI開発のためのオープンソースCSSフレームワーク。
 - 🔍 DrizzleOrm -> Node.jsおよびTypeScript用のオープンソース次世代データベースツールキット。
 - 💰 Stripe -> 最高かつ最も安全なオンライン決済サービス。
+- 💳 Waffo Pancake -> SaaSおよび独立開発者向けに安定したオンライン決済サービスを提供。
 - 💳 BagelPay -> SaaSおよび独立開発者向けに安定したオンライン決済サービスを提供。
 - 💳 Creem -> SaaSおよび独立開発者向けに安定したオンライン決済サービスを提供。
 - ✉️ Resend -> 開発者向けに作られたモダンなメールAPIサービス。
@@ -209,10 +210,8 @@ Apache 2.0 License
 
 ## kevin‘s other product
 
-- [Remover.plus - Free sora2 watermark remover](https://remover.plus)
+- [CodeProxy - High-Quota Codex Subscription & API Gateway ,¥1 = $1](https://codeproxy.dev)
 - [FreeTempMail - opensource free temp mail](https://mail.aitre.cc)
-- [NuxtDir - discover powerful ai website worldwide](https://nuxtdir.com)
-- [CheapGpt - ai llm gateway,¥1 = $1](https://ai.linktre.cc)
 - [linktre-tools - indie maker tools](https://github.com/PennyJoly/linktre-tools)
 
 <a href="https://buymeacoffee.com/c2500338765" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 60px !important;width: 217px !important;" ></a>
