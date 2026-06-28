@@ -10,7 +10,7 @@ NuxtPro is an open-source enterprise-level SaaS template based on Nuxt3, pre-int
 
 🚀 If you are looking for a Nuxt framework-based, all-in-one SaaS template with a built-in admin system and front-end/back-end compatibility, consider the commercial version of NuxtPro? (https://nuxtpro.com). The commercial version of NuxtPro allows you to launch an MVP in just 1 hour, validate your needs, and save a lot of development time. NuxtPro focuses on small and beautiful products, giving you more time to spend on promotion and operations. With mainstream AI products, a one-person company can efficiently generate revenue.
 
-👉 NuxtPro Commercial Version $40 Limited Time Early Bird Discount Coupon -> https://x.com/PennyJoly
+👉 NuxtPro Commercial Version details -> https://x.com/PennyJoly
 
 ## ✨ Product Features
 Highly integrated with the most popular open-source technology stack solutions, making your journey to global revenue generation just a moment away.
