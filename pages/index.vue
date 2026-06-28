@@ -117,7 +117,7 @@
           </div>
           <div class="text-center p-6 bg-white/50 backdrop-blur-sm rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1">
             <div class="bg-indigo-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-              <img src="~/assets/imgs/feature/creem.ico" alt="Creem" class="w-12 h-12 text-purple-600">
+              <img src="~/assets/imgs/feature/waffo.svg" alt="Waffo Pancake" class="w-12 h-12 text-purple-600">
             </div>
             <h3 class="text-xl font-semibold mb-3">{{ $t('home.features.sutTitle_8') }}</h3>
             <p class="text-gray-600">{{ $t('home.features.subDescription_8') }}</p>
@@ -315,6 +315,10 @@
             <button v-if="paymentMethod == 3"  @click="openPayment('prod_5t8s9rmvF8iuvVI4DxCJww','')" class="w-full bg-black text-white py-3 rounded-full relative overflow-hidden group">
               <span class="relative group-hover:scale-110 transition-transform duration-300">{{ $t('home.pricing.buyButton') }}</span>
             </button>
+            <!-- creem  此处是WaffoPancake的价格 id ，测试时换成自己的Waffo Pancake价格 id-->
+            <button v-if="paymentMethod == 6"  @click="openPayment('PROD_1eLYYggzAS1C7fEjGvxtwa','onetime')" class="w-full bg-black text-white py-3 rounded-full relative overflow-hidden group">
+              <span class="relative group-hover:scale-110 transition-transform duration-300">{{ $t('Button') }}</span>
+            </button>
           </div>
 
            <!-- Starter Plan  -->
@@ -346,6 +350,10 @@
             </button>
              <!-- bagelpay 此处是bagelpay的商品id ，测试时换成自己的商品id -->
             <button v-if="paymentMethod == 5" @click="openPayment(isAnnual ?'prod_1972471388709662722': 'prod_1972471388709662722','onetime')" class="w-full bg-purple-600 text-white py-3 md:py-4 rounded-full relative overflow-hidden group max-w-xs mx-auto mt-auto">
+              <span class="relative group-hover:scale-110 transition-transform duration-300 text-sm md:text-base">{{ $t('home.pricing.buyNow') }}</span>
+            </button>
+             <!-- waffo pancake 此处是WaffoPancake的商品id ，测试时换成自己的商品id -->
+            <button v-if="paymentMethod == 6" @click="openPayment(isAnnual ?'PROD_1eLYYggzAS1C7fEjGvxtwa': 'prod_1972471388709662722','onetime')" class="w-full bg-purple-600 text-white py-3 md:py-4 rounded-full relative overflow-hidden group max-w-xs mx-auto mt-auto">
               <span class="relative group-hover:scale-110 transition-transform duration-300 text-sm md:text-base">{{ $t('home.pricing.buyNow') }}</span>
             </button>
           </div> 

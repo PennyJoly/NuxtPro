@@ -1,7 +1,7 @@
 export default {
     home: {
         title: 'NuxtPro',
-        description: '基于Nuxt3的企业级SaaS出海模板，预集成Stripe/Cream支付、谷歌登录、多语言路由和SEO工具。快速构建SSR的全球化Web应用，开箱即用',
+        description: '基于Nuxt3的企业级SaaS出海模板，预集成Stripe/Waffo Pancake/Paypal/Bagel Pay/Creem等支付、谷歌登录、多语言路由和SEO工具。快速构建SSR的全球化Web应用，开箱即用',
         startLink: '立即开始免费体验~',
         thirdPartyLink: '前往Github~',
         loginButton: '登录',
@@ -31,7 +31,7 @@ export default {
             subDescription_6: '用于 Node.js 和 TypeScript 的开源下一代数据库工具包',
             sutTitle_7: 'Stripe',
             subDescription_7: '最好、最安全的在线支付服务。',
-            sutTitle_8: 'Creem',
+            sutTitle_8: 'Waffo Pancake',
             subDescription_8: '为 SaaS 和独立开发者提供稳定的的在线支付服务，且不会让他们破产。',
             sutTitle_9: 'Resend',
             subDescription_9: '为开发者们打造的现代邮件API服务。',
@@ -64,7 +64,7 @@ export default {
             overboardPdf:'从零开始的一站式出海指南PDF',
             nuxtJSTemplate: 'NuxtJs3模板',
             seoSupports:'SEO基础功能支持',
-            stripeAndCreem: '无缝集成Stripe和Creem支付及WebHook回调',
+            stripeAndCreem: '无缝集成Stripe和Waffo Pancake等支付及WebHook回调',
             authThird:'安全授权认证及第三方登录集成',
             i18Support:'国际化配置支持',
             zeroPWA:'零配置PWA集成',
@@ -99,16 +99,17 @@ export default {
             enterprisePlanPermanentAccess: '永久访问',
             enterprisePlanAllFeaturesIncluded: '所有功能都包含在内',
             enterprisePlanFreeUpdatesForLife: '终身免费更新',
-            enterpriseButton: '立即订阅'
+            enterpriseButton: '立即订阅',
+            buyNow: '立即购买',
         },
         testimonials: {
             title: '客户评价'
         },
         faqs:{
             question1: 'NuxtPro是什么？',
-            answer1: 'NuxtPro是一款基于Nuxt3的企业级SaaS出海模板，预集成Stripe/Cream支付、谷歌登录、多语言路由和SEO工具。开发者可快速构建支持服务端渲染(SSR)或静态生成(SSG)的全球化Web应用，开箱即用。',
+            answer1: 'NuxtPro是一款基于Nuxt3的企业级SaaS出海模板，预集成Stripe/Waffo Pancake等支付、谷歌登录、多语言路由和SEO工具。开发者可快速构建支持服务端渲染(SSR)或静态生成(SSG)的全球化Web应用，开箱即用。',
             question2: 'NuxtPro如何运作？',
-            answer2: 'NuxtPro采用"配置优先"原则：1、自动生成多语言路由（如/zh/home, /ja/home）;2、预构建认证模块（谷歌OAuth&JWT）;3、Stripe/Cream SDK插件式支付流程;4、Nuxt3钩子注入SEO友好元标签。',
+            answer2: 'NuxtPro采用"配置优先"原则：1、自动生成多语言路由（如/zh/home, /ja/home）;2、预构建认证模块（谷歌OAuth&JWT）;3、Stripe/Waffo Pancake SDK插件式支付流程;4、Nuxt3钩子注入SEO友好元标签。',
             question3: '如何创建NuxtPro项目？',
             answer3: '您可以通过克隆https://github.com/PennyJoly/NuxtPro.git来创建NuxtPro项目。',
             question4: '如何本地运行NuxtPro？',
@@ -120,7 +121,7 @@ export default {
             question7: 'NuxtPro与其他类似产品有什么区别？',
             answer7: 'NuxtPro提供SSR/SSG支持，开箱即用以及更详细的数据分析及智能营销工具。',
             question8: '我怎样付款？',
-            answer8: '您可以通过Stripe/Cream进行付款。',
+            answer8: '您可以通过Stripe/Waffo Pancake/Paypal/Bagel Pay/Creem进行付款。',
         },
         cta:{
             title: '准备好以最短时间构建发布你的出海SAAS了吗？',
@@ -142,7 +143,7 @@ export default {
         },
         seo:{
             title: 'NuxtPro:开源的Nuxt3 SaaS一站式出海模板 | 多语言、支付和友好SEO（Nuxt3）',
-            description: 'NuxtPro是一款基于Nuxt3的开源企业级SaaS模板，预集成全球支付网关（Stripe/Cream）、谷歌OAuth、多语言路由和SEO优化工具。为开发人员提供SSR/SSG支持，开箱即用。',
+            description: 'NuxtPro是一款基于Nuxt3的开源企业级SaaS模板，预集成全球支付网关（Stripe/Waffo Pancake等）、谷歌OAuth、多语言路由和SEO优化工具。为开发人员提供SSR/SSG支持，开箱即用。',
         }
     },
     blog: {
@@ -184,6 +185,7 @@ export default {
         about: "关于我们",
         contact: "联系我们",
         terms: "条款",
+        refund: "退款政策",
         roadmap: "路线图",
     },
     license: {
@@ -283,7 +285,7 @@ export default {
     terms: {
         title: "服务条款",
         subtitle: "管理我们服务使用的条款和条件",
-        date: "2025/04/28",
+        date: "2026/06/28",
         introduction: {
           heading: "引言",
           p1: "本服务条款（'条款'）管辖您对我们网站和服务的使用。通过访问或使用我们的服务，即表示您同意受这些条款的约束。"
@@ -310,7 +312,8 @@ export default {
           item1: "以任何违反适用法律或法规的方式使用我们的服务",
           item2: "从事任何限制或抑制任何人使用或享受我们服务的行为",
           item3: "试图未经授权访问我们的服务器或网络",
-          item4: "使用我们的服务分发恶意软件或其他有害代码"
+          item4: "使用我们的服务分发恶意软件或其他有害代码",
+          item5: "生成或传播 CSAM、NSFW、深度伪造、暴力仇恨等违规内容"
         },
         termination: {
           heading: "终止",
@@ -329,6 +332,45 @@ export default {
           p1: "如果您对这些条款有任何疑问，请联系我们。"
         }
     },
+    refund: {
+    title: "退款政策",
+    subtitle: "关于订单退款申请、适用范围与处理时效的说明",
+    date: "最后更新日期: 2026/06/25",
+    overview: {
+      heading: "政策概览",
+      p1: "我们希望您对购买体验满意。如您在购买后遇到问题，可先联系我们说明情况，我们会尽力协助排查并提供合理解决方案。"
+    },
+    eligibility: {
+      heading: "可申请退款的情况",
+      p1: "在以下情形下，您通常可以申请退款：",
+      item1: "发生重复扣费或明显计费错误。",
+      item2: "由于系统或交付问题，您在购买后未能获得相应产品、服务或权限。",
+      item3: "法律法规要求我们提供退款，或我们书面同意特殊退款申请。"
+    },
+    nonRefundable: {
+      heading: "通常不予退款的情况",
+      p1: "除法律另有规定外，以下情况通常不支持退款：",
+      item1: "产品或服务已经正常交付，且不存在重大功能性问题。",
+      item2: "因您自身原因不再需要服务、误购，或未在购买前充分了解产品说明。",
+      item3: "超出我们规定或合理范围的退款申请时限后提出的申请。"
+    },
+    process: {
+      heading: "退款申请流程",
+      p1: "如需申请退款，请通过我们的官方联系方式与我们联系，并提供订单信息、付款凭证以及退款原因。我们可能会要求补充必要信息，以便核实您的请求。"
+    },
+    timeline: {
+      heading: "处理时效",
+      p1: "我们会在收到完整退款资料后尽快审核。若退款获批，实际到账时间取决于原支付渠道、银行或支付服务商的处理速度。"
+    },
+    changes: {
+      heading: "政策更新",
+      p1: "我们可能会不时更新本退款政策。更新后的版本将在本页面发布，并自发布之日起生效。"
+    },
+    contact: {
+      heading: "联系我们",
+      p1: "如果您对本退款政策有任何疑问，请联系我们。"
+    }
+  },
     roadmap: {
         title: "NuxtPro 的发展规划",
         description: "探索我们的开发计划、即将推出的功能，并分享您对未来增强功能的建议。",

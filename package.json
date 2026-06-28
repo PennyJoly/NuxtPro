@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "build": "nuxt build",
-    "dev": "nuxt dev --dotenv .env",
+    "dev": "nuxt dev --dotenv .env.dev",
     "prod": "nuxt dev --dotenv .env.prod",
     "start:prod": "dotenv -e .env.prod -- node .output/server/index.mjs",
     "generate": "nuxt generate",
@@ -20,6 +20,7 @@
     "@nuxtjs/sitemap": "^7.2.10",
     "@unlok-co/nuxt-stripe": "^4.0.2",
     "@vite-pwa/nuxt": "^0.10.6",
+    "@waffo/pancake-ts": "^0.11.0",
     "bagelpay": "^1.0.6",
     "better-auth": "^1.2.7",
     "canvas-confetti": "^1.9.3",

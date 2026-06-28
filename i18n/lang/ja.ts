@@ -2,7 +2,7 @@ export default {
     welcome: 'こんにちは',
     home: {
         title: 'NuxtPro',
-        description: 'オープンソースのNuxt3向けSaaSテンプレートで、Stripe/Creamをはじめとするグローバル決済ゲートウェイ、Google OAuth、多言語ルーティング（i18n）、SEO最適化ツールを事前に統合。多言語Webアプリを立ち上げる開発者向けに設計されており、SSR/SSGのサポートと本番環境レベルのセキュリティを標準で提供します。',
+        description: 'オープンソースのNuxt3向けSaaSテンプレートで、Stripe/Waffo Pancake/Paypal/Bagel Pay/Creemをはじめとするグローバル決済ゲートウェイ、Google OAuth、多言語ルーティング（i18n）、SEO最適化ツールを事前に統合。多言語Webアプリを立ち上げる開発者向けに設計されており、SSR/SSGのサポートと本番環境レベルのセキュリティを標準で提供します。',
         startLink: '無料トライアルを開始',
         thirdPartyLink: 'Github →',
         loginButton: 'ログイン',
@@ -33,7 +33,7 @@ export default {
             subDescription_6: 'Node.js & TypeScriptのためのオープンソースの次世代データベースツールキット。',
             sutTitle_7: 'Stripe',
             subDescription_7: '最も安全なオンライン支払いサービス。',
-            sutTitle_8: 'Creem',
+            sutTitle_8: 'Waffo Pancake',
             subDescription_8: 'SaaSとインディーハッカーのためのスムーズな支払い。',
             sutTitle_9: 'Resend',
             subDescription_9: '開発者のための現代のメールサービスとAPI。',
@@ -65,7 +65,7 @@ export default {
             overboardPdf: '最初からのワンストップ海外ガイドPDF',
             nuxtJSTemplate: 'NuxtJs3テンプレート',
             seoSupports: '基本的なSEO機能のサポート',
-            stripeAndCreem: 'StripeとCreemの支払いおよびWebHookコールバックのシームレスな統合',
+            stripeAndCreem: 'StripeとWaffo Pancakeの支払いおよびWebHookコールバックのシームレスな統合',
             authThird: '安全な認証認証およびサードパーティログイン統合',
             i18Support: '国際化設定サポート',
             zeroPWA: 'ゼロ設定のPWA統合',
@@ -100,7 +100,8 @@ export default {
             enterprisePlanPermanentAccess: 'すべての機能が含まれています',
             enterprisePlanAllFeaturesIncluded: '永久アクセス',
             enterprisePlanFreeUpdatesForLife: '無料のライフタイムアップデート',
-            enterpriseButton: 'Buy Now!'
+            enterpriseButton: 'Buy Now!',
+            buyNow: '🎁Buy Now',
         },
         testimonials: {
             title: 'お客様の声'
@@ -108,9 +109,9 @@ export default {
         faqs:{
             title: 'よくある質問',
             question1: 'NuxtProとは何ですか？',
-            answer1: 'NuxtProは、Nuxt3を使用した企業向けのSaaS出海テンプレートです。Stripe/Creamの支払い、Google OAuth、多言語ルーティング、SEOツールがプリビルドされています。開発者は、SSRまたはSSGのグローバルWebアプリケーションを迅速に構築できます。',    
+            answer1: 'NuxtProは、Nuxt3を使用した企業向けのSaaS出海テンプレートです。Stripe/Waffo Pancake/Paypal/Bagel Pay/Creemの支払い、Google OAuth、多言語ルーティング、SEOツールがプリビルドされています。開発者は、SSRまたはSSGのグローバルWebアプリケーションを迅速に構築できます。',    
             question2: 'NuxtProはどのように動作しますか？',
-            answer2: 'NuxtProは「設定よりもコード」という哲学に基づいて動作します。1、多言語ルート（例：/en/home、/es/home）を自動生成します。2、事前構築された認証モジュール（Google OAuth & JWT）。3、Stripe/Cream SDKsによるプラグアンドプレイの決済フロー。4、Nuxt3フックを介してSEOフレンドリーなメタタグを注入します。',
+            answer2: 'NuxtProは「設定よりもコード」という哲学に基づいて動作します。1、多言語ルート（例：/en/home、/es/home）を自動生成します。2、事前構築された認証モジュール（Google OAuth & JWT）。3、Stripe/Waffo Pancake SDKsによるプラグアンドプレイの決済フロー。4、Nuxt3フックを介してSEOフレンドリーなメタタグを注入します。',
             question3: 'NuxtProプロジェクトを作成するにはどうすればよいですか？',
             answer3: 'https://github.com/PennyJoly/NuxtPro.git をgit cloneすることができます',
             question4: 'NuxtProプロジェクトを実行するにはどうすればよいですか？',
@@ -122,7 +123,7 @@ export default {
             question7: 'NuxtProが同様の製品と比べて優れている点は何ですか？',
             answer7: 'NuxtProは、SSR/SSGのサポートと本番環境グレードのセキュリティを最初から提供します。',
             question8: '支払いはどのように行えばよいですか？',
-            answer8: 'Stripe/Creamで支払いを行うことができます',
+            answer8: 'Stripe/Waffo Pancake/Paypal/Bagel Pay/Creemで支払いを行うことができます',
           
         },
         cta:{
@@ -143,7 +144,7 @@ export default {
         },
         seo:{
             title: 'NuxtPro:開源のNuxt3 SaaSオールインワン出海テンプレート | 多言語、支払い、SEO対応（Nuxt3）',
-            description: 'NuxtProは、Nuxt3を使用した開源の企業向けSaaSテンプレートです。Stripe/Creamの支払い、Google OAuth、多言語ルーティング、SEOツールがプリビルドされています。開発者は、SSRまたはSSGのグローバルWebアプリケーションを迅速に構築できます。',
+            description: 'NuxtProは、Nuxt3を使用した開源の企業向けSaaSテンプレートです。Stripe/Waffo Pancakeの支払い、Google OAuth、多言語ルーティング、SEOツールがプリビルドされています。開発者は、SSRまたはSSGのグローバルWebアプリケーションを迅速に構築できます。',
         }
     },
     blog: {
@@ -185,6 +186,7 @@ export default {
         contact: "お問い合わせ",
         terms: "利用規約",
         privacy: "プライバシーポリシー",
+        refund: "返金ポリシー",
         roadmap: "ルートマップ",
     },
     license: {
@@ -284,7 +286,7 @@ export default {
     terms: {
         title: "利用規約",
         subtitle: "当社のサービスの利用を管理する利用規約",
-        date: "2025/04/28",
+        date: "2026/06/28",
         introduction: {
           heading: "はじめに",
           p1: "本利用規約（「本規約」）は、お客様による当社のウェブサイトおよびサービスの利用を規定します。当社のサービスにアクセスまたは利用することにより、お客様は本規約に拘束されることに同意するものとします。"
@@ -311,7 +313,8 @@ export default {
           item1: "適用される法律または規制に違反する方法で当社のサービスを使用すること",
           item2: "他者による当社のサービスの利用または享受を制限または阻害する行為を行うこと",
           item3: "当社のサーバーまたはネットワークへの不正アクセスを試みること",
-          item4: "マルウェアまたはその他の有害なコードを配布するために当社のサービスを使用すること"
+          item4: "マルウェアまたはその他の有害なコードを配布するために当社のサービスを使用すること",
+          item5: "あるいは、CSAM（児童性的虐待資料）、NSFW（職場閲覧不適切）なコンテンツ、ディープフェイク、暴力的かつ悪意のあるコンテンツなど、ポリシーに違反するコンテンツを生成・拡散すること。",
         },
         termination: {
           heading: "終了",
@@ -328,6 +331,45 @@ export default {
         contact: {
           heading: "お問い合わせ",
           p1: "本規約についてご不明な点がございましたら、お問い合わせください。"
+        }
+    },
+    refund: {
+        title: "返金ポリシー",
+        subtitle: "返金申請の条件、対象範囲、および処理期間に関するご案内",
+        date: "最終更新日: 2026/06/25",
+        overview: {
+          heading: "概要",
+          p1: "ご購入体験にご満足いただけることを願っています。購入後に問題が発生した場合は、まず当社までご連絡ください。状況を確認し、合理的な解決策をご案内できるよう努めます。"
+        },
+        eligibility: {
+          heading: "返金対象となる可能性がある場合",
+          p1: "通常、以下のような場合に返金をご申請いただけます：",
+          item1: "重複請求または明らかな請求ミスが発生した場合。",
+          item2: "システム上または提供上の問題により、購入した商品、サービス、またはアクセス権を受け取れなかった場合。",
+          item3: "適用される法令により返金が必要な場合、または当社が書面で特別対応を承認した場合。"
+        },
+        nonRefundable: {
+          heading: "通常返金できない場合",
+          p1: "法令で別段の定めがある場合を除き、通常、以下のケースでは返金できません：",
+          item1: "商品またはサービスが正常に提供され、重大な機能上の問題がない場合。",
+          item2: "お客様の都合による不要、誤購入、または購入前に商品説明を十分に確認されなかった場合。",
+          item3: "当社が定める返金受付期間、または合理的な申請期間を過ぎてから返金を申請した場合。"
+        },
+        process: {
+          heading: "返金申請の方法",
+          p1: "返金をご希望の場合は、公式サポート窓口からご連絡のうえ、注文情報、支払い証明、および返金理由をご提供ください。内容確認のため、追加情報をお願いする場合があります。"
+        },
+        timeline: {
+          heading: "処理期間",
+          p1: "必要情報が揃った返金申請は、合理的な範囲で速やかに審査します。返金が承認された場合、実際の着金時期はご利用の決済手段、銀行、または決済事業者の処理状況により異なります。"
+        },
+        changes: {
+          heading: "ポリシーの更新",
+          p1: "当社は本返金ポリシーを随時更新することがあります。最新版は本ページに掲載され、掲載時点で効力を生じます。"
+        },
+        contact: {
+          heading: "お問い合わせ",
+          p1: "本返金ポリシーについてご不明な点がございましたら、お問い合わせください。"
         }
     },
     roadmap: {

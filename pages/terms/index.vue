@@ -32,6 +32,7 @@
             <li>{{ $t('terms.prohibitedActivities.item2') }}</li>
             <li>{{ $t('terms.prohibitedActivities.item3') }}</li>
             <li>{{ $t('terms.prohibitedActivities.item4') }}</li>
+            <li>{{ $t('terms.prohibitedActivities.item5') }}</li>
           </ul>
 
           <h2 class="mt-12 border-b pb-2">{{ $t('terms.termination.heading') }}</h2>

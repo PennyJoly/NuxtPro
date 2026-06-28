@@ -148,6 +148,12 @@ export default defineNuxtConfig({
       apiKey: process.env.NUXT_BAGELPAY_API_KEY,
       webhookSecret: process.env.NUXT_BAGELPAY_WEBHOOK_SECRET
     },
+    // waffoPancake
+    waffoPancake: {
+      merchantId: process.env.NUXT_WAFFO_PANCAKE_MERCHANT_ID,
+      privateKey: process.env.NUXT_WAFFO_PANCAKE_PRIVATE_KEY,
+      webhookSecret: process.env.NUXT_WAFFO_PANCAKE_WEBHOOK_SECRET
+    },
     // ipinfo 获取Ip信息
     ipinfoToken: process.env.IPINFO_TOKEN,
     //public中定义的属性既可以在服务端，也可以在客户端获取到

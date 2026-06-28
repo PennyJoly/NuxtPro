@@ -1,7 +1,7 @@
 export default {
     home: {
         title: 'NuxtPro',
-        description: '​Open-source Nuxt3 SaaS template, pre-integrated with global payment gateways (Stripe/Cream), Google OAuth, i18n routing, and SEO optimization tools. Designed for developers launching multilingual web apps, it offers SSR/SSG support and production-grade security out of the box.',
+        description: '​Open-source Nuxt3 SaaS boilerplate, pre-integrated with global payment gateways (Stripe/Waffo Pancake/Paypal/Bagel Pay/Creem), Google OAuth, i18n routing, and SEO optimization tools. Designed for developers launching multilingual web apps, it offers SSR/SSG support and production-grade security out of the box.',
         startLink: 'Start Free Trial~',
         thirdPartyLink: 'Github →',
         loginButton: 'Login',
@@ -46,7 +46,7 @@ export default {
             subDescription_6: 'Open source next-gen database toolkit for Node.js & TypeScript',
             sutTitle_7: 'Stripe',
             subDescription_7: 'Best and most secure online payment service.',
-            sutTitle_8: 'Creem',
+            sutTitle_8: 'Waffo Pancake',
             subDescription_8: 'Smooth payments for SaaS and Indie Hackers that don`t break the bank.',
             sutTitle_9: 'Resend',
             subDescription_9: 'Modern email service and API for developers.',
@@ -78,7 +78,7 @@ export default {
             overboardPdf: 'One-stop overseas guide PDF from scratch',
             nuxtJSTemplate: 'NuxtJs3 template',
             seoSupports: 'Basic SEO functionality support',
-            stripeAndCreem: 'Seamless integration of Stripe and Creem payments and WebHook callbacks',
+            stripeAndCreem: 'Seamless integration of Stripe and Waffo Pancake payments and WebHook callbacks',
             authThird: 'Secure authorization authentication and third-party login integration',
             i18Support: 'Internationalization configuration support',
             zeroPWA: 'Zero-configuration PWA integration',
@@ -113,7 +113,8 @@ export default {
             enterprisePlanPermanentAccess: 'allFeaturesIncluded',
             enterprisePlanAllFeaturesIncluded: 'permanentAccess',
             enterprisePlanFreeUpdatesForLife: 'freeUpdatesForLife',
-            enterpriseButton: 'Buy Now!'
+            enterpriseButton: 'Buy Now!',
+            buyNow: 'Buy Now',
         },
         testimonials: {
             title: 'What Our Customers Say?'
@@ -121,7 +122,7 @@ export default {
         faqs:{
             title: 'Frequently Asked Questions',
             question1: 'What is this NuxtPro?',
-            answer1: 'NuxtPro is an ​open-source enterprise-ready SaaS template built on Nuxt3, pre-integrated with global payment gateways (Stripe/Cream), Google OAuth, i18n routing, and SEO optimization tools. Designed for developers launching multilingual web apps, it offers SSR/SSG support and production-grade security out of the box.',
+            answer1: 'NuxtPro is an ​open-source enterprise-ready SaaS boilerplate built on Nuxt3, pre-integrated with global payment gateways (Stripe/Waffo Pancake/Paypal/Bagel Pay/Creem), Google OAuth, i18n routing, and SEO optimization tools. Designed for developers launching multilingual web apps, it offers SSR/SSG support and production-grade security out of the box.',
             question2: 'How does NuxtPro work?',
             answer2: 'NuxtPro operates on a ​**"configuration-over-code"** philosophy.1、Auto-generates i18n routes (e.g., /en/home, /es/home);2、Pre-built auth modules (Google OAuth & JWT);3、Plug-and-play payment flows with Stripe/Cream SDKs;4、SEO-friendly meta tags injected via Nuxt3 hooks.',
             question3: 'How to create NuxtPro Project?',
@@ -135,7 +136,7 @@ export default {
             question7: 'What advantages does NuxtPro have over similar products?',
             answer7: 'NuxtPro offers SSR/SSG support and production-grade security out of the box.',
             question8: 'How can I make payments?',
-            answer8: 'You can make payments with Stripe/Cream',
+            answer8: 'You can make payments with Stripe/Waffo Pancake/Paypal/Bagel Pay/Creem.',
         },
         cta:{
             title: 'Ready to launch your SaaS with the shortest time?',
@@ -199,6 +200,7 @@ export default {
         contact: "Contact Us",
         privacy: "Privacy Policy",
         terms: "Terms",
+        refund: "Refund Policy",
         roadmap: "Roadmap",
     },
     license: {
@@ -298,7 +300,7 @@ export default {
     terms: {
         title: "Terms of Service",
         subtitle: "Terms and conditions governing the use of our services",
-        date: "2025/04/28",
+        date: "2026/06/28",
         introduction: {
           heading: "Introduction",
           p1: "These Terms of Service ('Terms') govern your use of our website and services. By accessing or using our services, you agree to be bound by these Terms."
@@ -325,7 +327,8 @@ export default {
           item1: "Use our services in any way that violates applicable laws or regulations",
           item2: "Engage in any conduct that restricts or inhibits anyone's use or enjoyment of our services",
           item3: "Attempt to gain unauthorized access to our servers or networks",
-          item4: "Use our services to distribute malware or other harmful code"
+          item4: "Use our services to distribute malware or other harmful code",
+          item5: "Generate or distribute content that violates our policies, including CSAM, NSFW material, deepfakes, or violent hateful content."
         },
         termination: {
           heading: "Termination",
@@ -342,6 +345,45 @@ export default {
         contact: {
           heading: "Contact Us",
           p1: "If you have any questions about these Terms, please contact us."
+        }
+    },
+    refund: {
+        title: "Refund Policy",
+        subtitle: "How refund requests, eligibility, and processing timelines are handled",
+        date: "Last Updated: 2026/06/25",
+        overview: {
+          heading: "Overview",
+          p1: "We want you to have a good purchase experience. If you run into an issue after buying, please contact us first and we will do our best to investigate and offer a reasonable resolution."
+        },
+        eligibility: {
+          heading: "When Refunds May Be Granted",
+          p1: "You may generally request a refund in the following situations:",
+          item1: "You were charged more than once or there was an obvious billing error.",
+          item2: "You did not receive the purchased product, service, or access because of a system or delivery issue.",
+          item3: "A refund is required by applicable law, or we approve a special-case request in writing."
+        },
+        nonRefundable: {
+          heading: "When Refunds Are Usually Not Available",
+          p1: "Unless otherwise required by law, refunds are generally not provided in these cases:",
+          item1: "The product or service was delivered as expected and there is no material functional issue.",
+          item2: "You no longer need the service, purchased by mistake, or did not review the product details before buying.",
+          item3: "The request is submitted after the refund window defined by us or after a reasonable processing period."
+        },
+        process: {
+          heading: "How to Request a Refund",
+          p1: "To request a refund, contact us through our official support channel and include your order details, payment proof, and the reason for your request. We may ask for additional information to verify the claim."
+        },
+        timeline: {
+          heading: "Processing Time",
+          p1: "We will review complete refund requests as soon as reasonably possible. If a refund is approved, the time it takes to appear in your account depends on your original payment method, bank, or payment provider."
+        },
+        changes: {
+          heading: "Policy Updates",
+          p1: "We may update this Refund Policy from time to time. The latest version will be posted on this page and becomes effective when published."
+        },
+        contact: {
+          heading: "Contact Us",
+          p1: "If you have any questions about this Refund Policy, please contact us."
         }
     },
     roadmap: {

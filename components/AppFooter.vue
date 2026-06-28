@@ -43,6 +43,7 @@
             <li><NuxtLink to="/license" class="hover:text-black">{{ $t('footer.license') }}</NuxtLink></li>
             <li><NuxtLink to="/privacy" class="hover:text-black">{{ $t('footer.privacy') }}</NuxtLink></li>
             <li><NuxtLink to="/terms" class="hover:text-black">{{ $t('footer.terms') }}</NuxtLink></li>
+            <li><NuxtLink to="/refund" class="hover:text-black">{{ $t('footer.refund') }}</NuxtLink></li>
           </ul>
         </div>
 
@@ -51,10 +52,7 @@
           <ul class="space-y-2">
             <li><a href="https://nuxtpro.com" target="_blank" rel="dofollow" class="hover:text-black">NuxtPro</a></li>
             <li><a href="https://github.com/PennyJoly/linktre-tools" target="_blank" class="hover:text-black">Linktre.cc</a></li>
-            <li><a href="https://ai.linktre.cc" target="_blank" class="hover:text-black">CheapGpt</a></li>
-            <li><a href="https://aitre.cc" target="_blank" class="hover:text-black">AITRE</a></li>
-            <li><a href="https://creem.io" target="_blank" class="hover:text-black">Creem</a></li>
-            <li><a href="https://devresourc.es" target="_blank" rel="nofollow" class="hover:text-black">Devresourc.es</a></li>
+            <li><a href="https://codeproxy.dev" target="_blank" class="hover:text-black">CodeProxy</a></li>
           </ul>
         </div>
 
