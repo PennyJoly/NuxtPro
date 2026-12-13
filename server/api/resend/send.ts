@@ -1,6 +1,7 @@
 import { Resend } from 'resend';
 import { join } from 'path';
 import fs from 'fs';
+import { sendViaSequenzy } from '../../utils/sequenzy';
 
 const resend = new Resend(process.env.NUXT_RESEND_API_KEY);
 
@@ -54,10 +55,30 @@ export default defineEventHandler(async (event) => {
       htmlTemplate = htmlTemplate.replace(regex, String(value))
     })
     
+    const from = process.env.NUXT_EMAIL_FROM || `${defaultData.product_name} <onboarding@resend.dev>`;
+    const subject = data.subject || `${defaultData.thanksForPurchase} ${defaultData.product_name}！`;
+
+    if (
+      process.env.NUXT_EMAIL_PROVIDER === 'sequenzy' ||
+      (!process.env.NUXT_RESEND_API_KEY && Boolean(process.env.NUXT_SEQUENZY_API_KEY))
+    ) {
+      const apiKey = process.env.NUXT_SEQUENZY_API_KEY;
+      if (!apiKey) {
+        throw new Error('NUXT_SEQUENZY_API_KEY is required when NUXT_EMAIL_PROVIDER=sequenzy');
+      }
+      return await sendViaSequenzy({
+        apiKey,
+        from,
+        to: email,
+        subject,
+        html: htmlTemplate,
+      });
+    }
+
     const response = await resend.emails.send({
-      from: `${defaultData.product_name} <onboarding@resend.dev>`,
+      from,
       to: [email],
-      subject: data.subject || `${defaultData.thanksForPurchase} ${defaultData.product_name}！`,
+      subject,
       html: htmlTemplate,
     })
 
